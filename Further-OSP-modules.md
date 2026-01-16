@@ -1,5 +1,3 @@
-# Further OSP modules
-
 Besides BSP scheduling, OSP offers several tools and algorithms for further related problems.
 
 ## Partitioning
